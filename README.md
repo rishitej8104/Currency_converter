@@ -5,7 +5,7 @@ The Currency Converter is a simple web application developed using HTML, CSS, an
 
 ## Live Demo
 
-[Click here to view the Currency Converter](https://yourusername.github.io/repository-name/)
+[Click here to view the Currency Converter]( https://rishitej8104.github.io/Currency_converter/)
 
 ## Technologies Used
 - **HTML5** – Structure of the application.
